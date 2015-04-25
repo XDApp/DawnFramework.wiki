@@ -1,3 +1,5 @@
 # Dawn Framework
 
-Welcome!
+Welcome!    
+
+Please have a look at the sidebar. :smile: 
