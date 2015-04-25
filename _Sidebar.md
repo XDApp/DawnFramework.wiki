@@ -11,3 +11,26 @@ Dawn Framework Access Object
 * Window
 * SpriteManager
 * InputManager
+* NotificationManager
+* NetworkManager
+* GameCenter
+* Util
+
+# Engine
+Cannot directly access
+* TextureManager
+* ProgramManager
+* FontManager
+* CacheManager
+* SystemManager
+
+# Framework
+Framework Objects
+* Audio
+* Resource
+* Texture
+* Bitmap
+* Window
+* Scene
+* Data
+* Font
