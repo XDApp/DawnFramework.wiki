@@ -2,7 +2,7 @@
 Dawn Framework Access Object
 * AudioManager
 * DebugManager
-* [WindowManager](https://github.com/XDApp/DawnFramework/wiki/Window-Manager)
+* [[WindowManager | Window Manager]]
 * DataManager
 * ResourceManager
 * GraphicsManager
