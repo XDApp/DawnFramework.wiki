@@ -1,5 +1,10 @@
 #### [[Home | Home]]    
 
+# Basic
+
+* [[Initialize | Initialize]]
+
+
 # DF->...
 Dawn Framework Access Object
 * AudioManager
