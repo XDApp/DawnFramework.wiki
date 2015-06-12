@@ -5,8 +5,8 @@ A manager used to output debug data.
 + Class | DDebugManager   
 + BaseClass | DawnEngineObject  
 
-+ Header | [DDebugManager.h](../../blob/master/Source/DDebugManager.h)  
-+ Source | [DDebugManager.cpp](../../blob/master/Source/DDebugManager.cpp)  
++ Header | [DDebugManager.h](../blob/master/Source/DDebugManager.h)  
++ Source | [DDebugManager.cpp](../blob/master/Source/DDebugManager.cpp)  
 
 + Access | DF->DebugManager  
 
