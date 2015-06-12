@@ -1,7 +1,7 @@
 #### [[Home | Home]]    
 
 # Basic
-
+* [[Clone | Clone]]
 * [[Initialize | Initialize]]
 
 
