@@ -2,6 +2,7 @@
 
 # Basic
 * [[Clone | Clone]]
+* [[Dependence | Dependence]]
 * [[Initialize | Initialize]]
 
 
